@@ -2,7 +2,7 @@
 
 A Claude Code skill that makes anime-style scenes drawn entirely in code (Remotion): windy hillsides with trees, grass and clouds; weather and lighting (golden hour, storm, mist, snow); rainy pond and veranda. It asks what you want, shows one frame first, and renders a clip once you approve.
 
-This skill is adapted from Code Frames' MIT-licensed anime-scenes, anime-weather and anime-rain skills, and improved with a guided question flow, autumn colour palettes, a short-clip recipe and a tested setup.
+> **Credit:** adapted from [Code Frames](https://github.com/code-frames)' MIT-licensed [anime-scenes](https://github.com/code-frames/codeframes-anime-scenes), [anime-weather](https://github.com/code-frames/codeframes-anime-weather) and [anime-rain](https://github.com/code-frames/codeframes-anime-rain) skills, and improved with a guided question flow, autumn colour palettes, a short-clip recipe and a tested setup.
 
 ## Install
 
